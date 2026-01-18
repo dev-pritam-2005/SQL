@@ -1,0 +1,43 @@
+Main Categories of SQL Commands
+The commands in SQL are categorized into three main groups, with an additional one introduced:
+
+DDL (Data Definition Language): 
+These commands define the structure of the database.
+
+CREATE: Used to create databases, tables, etc.
+
+ALTER: Used to modify existing database objects, like adding or removing columns from a table.
+
+DROP: Used to delete entire databases or tables.
+
+
+
+DML (Data Manipulation Language): These commands deal with actual data within the tables.
+
+INSERT: Used to add new rows/data into a table.
+UPDATE: Used to modify existing data in a table.
+DELETE: Used to remove rows/data from a table.
+SELECT: Used to retrieve or fetch data from a table.
+
+
+
+DCL (Data Control Language): These commands control access and permissions within the database.
+
+GRANT: Grants rights and permissions to users.
+REVOKE: Removes rights and permissions from users.
+
+
+TCL (Transaction Control Language): These commands manage transactions. 
+
+
+Key Features and Advantages of SQL
+
+Simplicity: SQL has an English-like syntax, making it easy to understand.
+
+Ubiquity (Universality): Nearly every relational database management system supports SQL, meaning core SQL knowledge is widely applicable across different systems like MySQL, PostgreSQL, and Oracle.
+
+Flexibility: It allows joining multiple tables to create complex queries.
+
+Performance: SQL can effectively query large amounts of data.
+
+Data Integrity: SQL supports features like primary and foreign keys to maintain data consistency.
